@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0.6, "left": -0.6, "attrs": {} },
+    { "type": "ws2812", "id": "rgb1", "top": -147.5, "left": 114.2, "attrs": {} },
+    {
+      "type": "wokwi-led-ring",
+      "id": "ring1",
+      "top": -248.96,
+      "left": -56.41,
+      "attrs": { "pixels": "16" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -80.2,
+      "left": 240,
+      "attrs": { "color": "green", "xray": "1" }
+    }
+  ],
+  "connections": [
+    [ "ring1:GND", "uno:GND.1", "black", [ "h-86.4", "v57.6" ] ],
+    [ "ring1:VCC", "uno:5V", "red", [ "h-38.4", "v307.2", "h188.2" ] ],
+    [ "ring1:DIN", "uno:6", "green", [ "v19.2", "h9.6" ] ],
+    [ "btn1:1.l", "uno:2", "green", [ "h0" ] ],
+    [ "btn1:2.l", "uno:GND.1", "green", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}
